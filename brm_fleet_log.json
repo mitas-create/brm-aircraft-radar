@@ -359,19 +359,7 @@
       }
     },
     "duplicate_events": [],
-    "current_flight": {
-      "id": "973df8868eac",
-      "registration": "OK-HTO",
-      "callsign": "OKHTO",
-      "type": "BR23",
-      "takeoff_time": "2026-10-19T06:50:16.054850+00:00",
-      "takeoff_lat": 50.335876,
-      "takeoff_lon": 15.944001,
-      "takeoff_known": true,
-      "last_seen_ts": "2026-12-29T12:28:48.447005+00:00",
-      "last_lat": 50.324799,
-      "last_lon": 14.583628
-    },
+    "current_flight": null,
     "flights": [
       {
         "id": "e47a4b13f664",
@@ -565,6 +553,21 @@
         "landing_time": "2026-11-02T08:47:51.838754+00:00",
         "landing_lat": 50.131407,
         "landing_lon": 14.490447,
+        "landing_known": false,
+        "pilot": ""
+      },
+      {
+        "id": "973df8868eac",
+        "registration": "OK-HTO",
+        "callsign": "OKHTO",
+        "type": "BR23",
+        "takeoff_time": "2026-10-19T06:50:16.054850+00:00",
+        "takeoff_lat": 50.335876,
+        "takeoff_lon": 15.944001,
+        "takeoff_known": true,
+        "landing_time": "2026-12-29T12:28:48.447005+00:00",
+        "landing_lat": 50.324799,
+        "landing_lon": 14.583628,
         "landing_known": false,
         "pilot": ""
       }
